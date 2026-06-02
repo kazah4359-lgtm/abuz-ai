@@ -1,0 +1,6 @@
+# AGI Agent requirements
+python-telegram-bot
+chromadb
+openai
+pydantic
+python-dotenv
